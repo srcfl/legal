@@ -13,4 +13,5 @@ Human-readable index of all published versions across every legal document. Newe
 
 | Version | Effective    | Supersedes | Notes              |
 |---------|--------------|------------|--------------------|
+| v2      | verifieras   | v1         | Removes Meta, TikTok, LinkedIn Insight, Reddit, HubSpot and Microsoft Clarity. Website analytics is limited to GA4 (G-BKLJLE20S1) after consent, with Google signals and ad personalization turned off. Confirm effective date before merge. |
 | v1      | 2026-04-08   | —          | Initial version.   |

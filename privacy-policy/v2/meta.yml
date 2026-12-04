@@ -1,0 +1,13 @@
+version: v2
+effective_at: verifieras
+supersedes: v1
+languages:
+  - en
+  - sv
+notes: |
+  Removes Meta Pixel, TikTok Pixel, LinkedIn Insight Tag, Reddit Pixel,
+  HubSpot and Microsoft Clarity. Website analytics is limited to
+  Google Analytics 4 (GA4, measurement ID G-BKLJLE20S1), loaded only
+  after consent, with Google signals and ad personalization turned off.
+  v1 remains unchanged as the record of the text previously accepted.
+  Confirm the effective date before merge (placeholder: verifieras).

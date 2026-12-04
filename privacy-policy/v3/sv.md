@@ -1,6 +1,6 @@
 # Integritetspolicy
 
-_Senast uppdaterad: verifieras_
+_Gäller från: 2026-12-04_
 
 ## Inledning
 
@@ -82,6 +82,8 @@ Vi anlitar personuppgiftsbiträden för att kunna tillhandahålla tjänsterna. D
 - Supabase, som hanterar inloggning. Ett av projekten ligger för närvarande i London. Skyddsåtgärd för den behandlingen är EU:s adekvansbeslut för Storbritannien. En flytt till eu-north-1 (Stockholm) är planerad men inte genomförd.
 - Privy (Horkos, LLC), som fortfarande behandlar inloggningsuppgifter under utfasning, se avsnittet om konto och inloggning. Privy är ett bolag i USA.
 - Google, för webbplatsanalys (Google Analytics) och, när du väljer det, Google-inloggning.
+- Google Workspace, för e-post och support. Vi använder Google Workspace för all utgående e-post, inklusive till kunder och partners.
+- Arc, Sourceful Labs AB:s eget CRM-system, som vi använder för leads och kundkontakter (försäljning, installation och support).
 
 Ytterligare leverantörer av hårdvara, betalning eller e-handel kan ta del av uppgifter när det behövs för att fullgöra ett avtal. Vi namnger dem när uppgiften är bekräftad.
 

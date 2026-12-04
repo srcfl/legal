@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: verifieras_
+_Effective: 2026-12-04_
 
 ## Introduction
 
@@ -82,6 +82,8 @@ We use processors to provide the services. The main ones are:
 - Supabase, which handles sign-in. One of the projects is currently in London. The safeguard for that processing is the EU adequacy decision for the United Kingdom. A migration to eu-north-1 (Stockholm) is planned but has not been completed.
 - Privy (Horkos, LLC), which still processes sign-in data during decommissioning; see the section on accounts and sign-in. Privy is a company in the United States.
 - Google, for website analytics (Google Analytics) and, if you choose it, Google sign-in.
+- Google Workspace, for email and support. We use Google Workspace for all outgoing email, including to customers and partners.
+- Arc, Sourceful Labs AB’s own CRM system, which we use for leads and customer contacts (sales, installation and support).
 
 Additional hardware, payment or e-commerce providers may receive data where necessary to perform a contract. We will name them once that information is confirmed.
 

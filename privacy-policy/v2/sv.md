@@ -1,6 +1,6 @@
 # Integritetspolicy
 
-_Gäller från: verifieras_
+_Gäller från: 2026-12-04_
 
 ## Inledning
 

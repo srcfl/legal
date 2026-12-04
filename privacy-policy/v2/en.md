@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Effective: verifieras_
+_Effective: 2026-12-04_
 
 <!--
 Replace this placeholder with the full Privacy Policy text.

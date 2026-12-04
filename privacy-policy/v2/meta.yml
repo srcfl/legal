@@ -1,5 +1,5 @@
 version: v2
-effective_at: verifieras
+effective_at: 2026-12-04
 supersedes: v1
 languages:
   - en
@@ -10,4 +10,4 @@ notes: |
   Google Analytics 4 (GA4, measurement ID G-BKLJLE20S1), loaded only
   after consent, with Google signals and ad personalization turned off.
   v1 remains unchanged as the record of the text previously accepted.
-  Confirm the effective date before merge (placeholder: verifieras).
+  Effective date: 2026-12-04.

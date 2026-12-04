@@ -1,0 +1,16 @@
+version: v3
+effective_at: 2026-12-04
+supersedes: v2
+languages:
+  - en
+  - sv
+notes: |
+  Adds contact details (privacy@sourceful-labs.com and registered
+  address), account and sign-in processing (Supabase; Privy being
+  decommissioned before 2026-12-31), Active Control retention
+  (service life plus 36 months), recipients and international
+  transfers (including Google Workspace and the Arc CRM), data
+  subject rights, and a short notice on cadastral data. Does not
+  reintroduce HubSpot or marketing pixels removed in v2. v2 remains
+  unchanged as the record of the text previously accepted.
+  Effective date: 2026-12-04.
